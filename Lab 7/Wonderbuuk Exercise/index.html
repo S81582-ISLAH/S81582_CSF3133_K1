@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nature Portfolio - Lab 7</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="side-nav">
+        <h3>Explore</h3>
+        <a href="#hero">Home</a>
+        <a href="#slideshow">Gallery</a>
+        <a href="#profile">About Me</a>
+        <a href="#skills">Skills</a>
+        <a href="#faq">FAQ</a>
+    </div>
+    <div class="content">
+        <div id="hero" class="hero-section">
+            <img src="https://picsum.photos/id/1018/1200/600" alt="Mountain Landscape" class="hero-img">
+            <div class="hero-text">
+                <h1>Capturing the Wild</h1>
+                <p>A portfolio of nature and landscape photography.</p>
+            </div>
+        </div>
+        <section class="section-block">
+            <h2>Join My Newsletter</h2>
+            <div class="form-bg">
+                <div class="login-form">
+                    <h3>Sign Up</h3>
+                    <form action="#" method="POST">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" placeholder="Enter your email" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+        <section id="slideshow" class="section-block">
+            <h2>Featured Gallery</h2>
+            <div class="slideshow-container">
+                <div class="slide fade">
+                    <img src="https://picsum.photos/id/1015/800/400" alt="Nature 1">
+                </div>
+                <div class="slide fade">
+                    <img src="https://picsum.photos/id/1019/800/400" alt="Nature 2">
+                </div>
+                <div class="slide fade">
+                    <img src="https://picsum.photos/id/1024/800/400" alt="Nature 3">
+                </div>
+            </div>
+        </section>
+        <section id="profile" class="section-block">
+            <h2>About the Photographer</h2>
+            <div class="profile-card">
+                <img src="https://picsum.photos/id/1005/150/150" alt="Profile Picture" class="profile-pic">
+                <h3>Islah Hassanuldin</h3>
+                <p>Landscape Photographer</p>
+                <p>Based in the Rockies</p>
+                <div class="socials">
+                    <a href="#">Twitter</a> | <a href="#">Instagram</a> | <a href="#">Website</a>
+                </div>
+            </div>
+        </section>
+        <section id="skills" class="section-block">
+            <h2>Photography Skills</h2>
+            <p>Photoshop Mastery:</p>
+            <div class="progress-container">
+                <div class="progress-bar" id="progress-bar">0%</div>
+            </div>
+            <button id="increase-progress">Increase Skill</button>
+        </section>
+        <section id="faq" class="section-block">
+            <h2>Frequently Asked Questions</h2>
+            <button class="collapsible">What camera do you use?</button>
+            <div class="collapse-content">
+                <p>I primarily use a Sony A7III with a 24-70mm lens for most of my landscape shots.</p>
+            </div>
+
+            <button class="collapsible">Do you sell prints?</button>
+            <div class="collapse-content">
+                <p>Yes, you can contact me through the form above to inquire about print sizes and pricing.</p>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
