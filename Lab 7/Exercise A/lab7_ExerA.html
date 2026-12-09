@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoKampus Volunteer Day</title>
+    <link rel="stylesheet" href="lab7_ExerA.css"> <!-- links external CSS -->
+</head>
+<body>
+
+    <!-- Error 1 (Line 8): Changed `position: static;` to `position: relative;` to allow the text to be positioned over the banner image. -->
+    <!-- Error 2 (Line 12): Changed `rgb(0, 0, 0)` to `rgba(0, 0, 0, 0.5)` because the text background needed to be transparent, not solid black. -->
+    <!-- Error 3 (Line 41): Changed `slides[i]` to `slides[i].style` to correctly access and modify the display property of the HTML element. -->
+    <!-- Error 4 (Line 45): Changed `slides[slideIndex]` to `slides[slideIndex - 1]` because JavaScript arrays are 0-indexed, but the slideIndex counter starts at 1. -->
+    <!-- Error 5 (Line 50): Changed `progress <= 100` to `progress < 100` to prevent the bar from exceeding 100%. -->
+    <!-- Error 6 (Line 52): Changed `style.width = progress;` to `style.width = progress + "%";` because CSS requires the percentage unit. -->
+    <!-- Error 7 (Line 56): Changed the `querySelector(".collapsible")` to `querySelectorAll(".collapsible")` and set up a loop because the FAQ needs to toggle independently and extend to multiple questions. -->
+    <!-- Error 8 (Line 58): Changed the single `=` assignment to `===` comparison so the if-statement actually checks the state instead of setting it. -->
+
+    <!-- adds fixed side navigation -->
+    <nav class="side-nav">
+        <a href="#banner-section">Home</a>
+        <a href="#progress-section">Volunteer</a>
+        <a href="#faq-section">FAQ</a>
+    </nav>
+
+    <div class="main-content">
+        <div id="banner-section" class="banner">
+            <img src="banner.jpg" alt="Students cleaning the beach">
+            <h1 class="banner-text">EcoKampus Volunteer Day</h1>
+        </div>
+
+        <div class="slideshow-container">
+            <div class="slide"><img src="image1.jpg" alt="Beach clean-up"></div>
+            <div class="slide"><img src="image2.jpg" alt="Tree planting"></div>
+            <div class="slide"><img src="image3.jpg" alt="Recycling booth"></div>
+        </div>
+
+        <div id="progress-section" class="section-box">
+            <h2>Volunteer Registration Progress</h2>
+            <div class="progress-container">
+                <div class="progress-bar" id="bar">0%</div>
+            </div>
+            <button id="join">Join as Volunteer</button>
+            <button id="reset">Reset</button> <!-- adds reset button -->
+        </div>
+
+        <div id="faq-section" class="section-box">
+            <h2>Frequently Asked Questions</h2>
+            
+            <!-- adds three FAQ items -->
+            <div class="faq-item">
+                <button class="collapsible">Who can join?</button>
+                <div class="content"><p>All UMT students are welcome.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="collapsible">What should I bring?</button>
+                <div class="content"><p>Please bring a reusable water bottle, comfortable shoes, and sun protection.</p></div>
+            </div>
+
+            <div class="faq-item">
+                <button class="collapsible">Will I get a certificate?</button>
+                <div class="content"><p>Yes, all registered volunteers will receive an e-certificate after the event.</p></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="lab7_ExerA.js"></script> <!-- links external JavaScript -->
+</body>
+</html>

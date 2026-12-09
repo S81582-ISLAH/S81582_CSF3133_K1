@@ -1,0 +1,253 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    scroll-behavior: smooth; /* adds smooth scrolling */
+    background-color: #f4f4f4;
+}
+
+/* adds fixed side navigation */
+.side-nav {
+    position: fixed;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    width: 100px;
+    background-color: #2c3e50;
+    padding: 10px;
+    border-radius: 0 8px 8px 0;
+    z-index: 100;
+}
+
+.side-nav a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    margin-bottom: 5px;
+    text-align: center;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.side-nav a:hover {
+    background-color: #e74c3c; /* adds hover effect */
+}
+
+.main-content {
+    margin-left: 140px;
+    padding: 20px;
+}
+
+/* adds transparent image text banner */
+.banner {
+    position: relative;
+    width: 100%;
+    height: 350px;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 30px;
+}
+
+.banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.banner-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(0, 0, 0, 0.6); /* uses rgba for semi-transparent overlay */
+    color: white;
+    padding: 20px 40px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.banner-overlay h1 {
+    margin: 0 0 10px 0;
+}
+
+.banner-overlay p {
+    margin: 0;
+    font-size: 18px;
+}
+
+.section-block {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.section-block h2 {
+    color: #2c3e50;
+    margin-top: 0;
+}
+
+/* adds profile card styling */
+.profile-card {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    max-width: 350px;
+    margin: 0 auto;
+}
+
+.profile-pic {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #e74c3c;
+}
+
+.coach-title {
+    font-weight: bold;
+    color: #e74c3c;
+    margin: 5px 0 15px 0;
+}
+
+.social-links {
+    margin-bottom: 20px;
+}
+
+.social-links a {
+    color: #3498db;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+.contact-btn {
+    background-color: #2c3e50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.contact-btn:hover {
+    background-color: #1a252f;
+}
+
+/* adds progress bar styling */
+.progress-wrapper {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.progress-container {
+    background-color: #e0e0e0;
+    height: 25px;
+    border-radius: 15px;
+    overflow: hidden;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.progress-bar {
+    background-color: #27ae60;
+    height: 100%;
+    width: 0%;
+    color: white;
+    text-align: center;
+    line-height: 25px;
+    transition: width 0.4s ease;
+}
+
+#progressStatus {
+    font-weight: bold;
+    color: #27ae60;
+}
+
+/* adds form on background image */
+.form-bg {
+    background-image: url('gym-bg.jpg'); 
+    background-size: cover;
+    background-position: center;
+    padding: 40px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+}
+
+#joinForm {
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+#joinForm h3 {
+    text-align: center;
+    margin-top: 0;
+    color: #2c3e50;
+}
+
+#joinForm label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+}
+
+#joinForm input, #joinForm select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+#joinForm button {
+    width: 100%;
+    padding: 12px;
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#joinForm button:hover {
+    background-color: #c0392b;
+}
+
+/* adds media query for screens narrower than 768px */
+@media (max-width: 768px) {
+    .main-content {
+        margin-left: 0;
+        padding-top: 80px; 
+    }
+
+    .side-nav {
+        top: 0;
+        width: 100%;
+        transform: none;
+        border-radius: 0;
+        display: flex;
+        justify-content: space-around;
+        box-sizing: border-box;
+    }
+
+    .side-nav a {
+        margin-bottom: 0;
+        flex-grow: 1;
+    }
+
+    .form-bg {
+        padding: 15px;
+    }
+}
