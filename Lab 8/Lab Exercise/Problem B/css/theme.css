@@ -1,0 +1,139 @@
+/* overrides Bootstrap theme variables and brand colours */
+:root {
+    --bs-primary: #FF5722;
+    --bs-body-font-family: Arial, sans-serif;
+    --brand-purple: #6D28D9;
+    --brand-dark: #4C1D95;
+    --brand-accent: #F5B82E;
+}
+
+/* adds Google Font for headings */
+h1, h2, h3, .hero-title, .section-heading {
+    font-family: 'Poppins', Arial, sans-serif;
+}
+
+/* sets paragraph line height */
+p {
+    line-height: 1.6;
+}
+
+/* styles navbar brand and dark purple bar */
+.bg-brand-dark {
+    background-color: var(--brand-purple) !important;
+}
+
+.navbar-brand {
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+/* highlights active navigation link */
+.navbar .nav-link {
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: var(--brand-accent) !important;
+    text-decoration: underline;
+}
+
+/* styles hero header with cover background */
+.hero-banner {
+    background-image: linear-gradient(135deg, #2e1065 0%, #4c1d95 55%, #6d28d9 100%);
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-card {
+    background-color: rgba(17, 12, 46, 0.55);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.laptop-graphic {
+    width: 180px;
+    height: 110px;
+    background: linear-gradient(135deg, #c4b5fd, #8b5cf6);
+    border-radius: 8px;
+    border: 6px solid #6d28d9;
+}
+
+/* adds underline accent for section headings */
+.section-heading {
+    position: relative;
+    display: inline-block;
+    padding-bottom: 8px;
+}
+
+.section-heading::after {
+    content: "";
+    display: block;
+    width: 55px;
+    height: 3px;
+    background-color: var(--brand-accent);
+    margin-top: 6px;
+}
+
+.text-center .section-heading::after {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* styles product cards and hover lift */
+.card {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.card:hover {
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+/* styles gradient picture areas for product cards */
+.product-img {
+    height: 140px;
+    background-size: cover;
+    background-position: center;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.product-img-1 {
+    background-image: linear-gradient(135deg, #a78bfa, #7c3aed);
+}
+
+.product-img-2 {
+    background-image: linear-gradient(135deg, #f5b82e, #7e22ce);
+}
+
+.product-img-3 {
+    background-image: linear-gradient(135deg, #93c5fd, #312e81);
+}
+
+/* styles product price text */
+.price-text {
+    color: var(--brand-purple);
+}
+
+/* adds custom accent button class */
+.btn-accent {
+    background-color: var(--brand-accent);
+    color: #1f2937;
+    border: none;
+    font-weight: 600;
+}
+
+.btn-accent:hover,
+.btn-accent:focus {
+    background-color: #d99b1c;
+    color: #1f2937;
+}
+
+/* styles dark footer */
+.site-footer {
+    background-color: #212529;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+}

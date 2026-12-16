@@ -1,0 +1,50 @@
+/* adds custom branding colors and theme tweaks */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+}
+
+.bg-custom {
+    background-color: #1b2a4e;
+}
+
+.brand-logo {
+    display: inline-block;
+    background-color: #00b4d8;
+    color: #ffffff;
+    font-weight: bold;
+    padding: 2px 8px;
+    border-radius: 4px;
+    margin-right: 5px;
+}
+
+.hero-bg {
+    background: linear-gradient(rgba(27, 42, 78, 0.85), rgba(27, 42, 78, 0.85)), 
+                url('hero-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    border-radius: 0;
+}
+
+.btn-custom {
+    background-color: #00b4d8;
+    color: #ffffff;
+    border: none;
+}
+
+.btn-custom:hover {
+    background-color: #0096c7;
+    color: #ffffff;
+}
+
+.card {
+    border: none;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+/* adds responsive adjustments for small screens */
+@media (max-width: 768px) {
+    .jumbotron {
+        padding: 2rem 1rem;
+    }
+}

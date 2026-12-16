@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>FutureTech Solutions - Home</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</head>
+<body>
+
+    <!-- adds responsive navbar with custom brand logo -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-custom">
+        <a class="navbar-brand" href="index.html">
+            <span class="brand-logo">FT</span> FutureTech
+        </a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item active"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- adds hero section with display heading -->
+    <div class="jumbotron text-center hero-bg text-white">
+        <h1 class="display-4 fw-bold">Welcome to FutureTech Solutions</h1>
+        <p class="lead">Innovative IT consulting services tailored for your business growth.</p>
+        <a href="services.html" class="btn btn-custom btn-lg">Explore Services</a>
+    </div>
+
+    <!-- adds main container -->
+    <div class="container my-5">
+        <div class="row">
+            <div class="col-md-6">
+                <h2 class="h2 text-primary">Who We Are</h2>
+                <p class="text-muted">FutureTech Solutions is a startup dedicated to helping businesses modernize their technology infrastructure.</p>
+                <p>We combine strategy, cloud computing, and cybersecurity to keep your company ahead.</p>
+            </div>
+            <div class="col-md-6">
+                <!-- adds responsive image using img-fluid -->
+                <img src="home-team.jpg" alt="Team working on technology" class="img-fluid rounded shadow-sm">
+            </div>
+        </div>
+
+        <hr class="my-5">
+
+        <!-- adds company highlights using Bootstrap typography utilities -->
+        <h2 class="text-center mb-4">Company Highlights</h2>
+        <div class="row text-center">
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 p-3">
+                    <h3 class="h4 text-success">50+ Projects</h3>
+                    <p class="text-muted">Successfully delivered across diverse industries.</p>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 p-3">
+                    <h3 class="h4 text-success">24/7 Support</h3>
+                    <p class="text-muted">Dedicated monitoring and technical assistance.</p>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 p-3">
+                    <h3 class="h4 text-success">Cloud First</h3>
+                    <p class="text-muted">Scalable solutions built for modern remote teams.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- adds footer -->
+    <footer class="text-center mt-5 bg-dark text-white py-3">
+        <p class="mb-0">&copy; 2024 FutureTech Solutions. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
